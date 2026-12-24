@@ -50,46 +50,6 @@
   "instagram_posted_at": null
  },
  {
-  "id": "ep2_part1",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/08f2b4393fce841218689f7a1e2727dd819ab8cc/tiktok-parts/sky_part1.mp4",
-  "caption": "Bolt says HE painted the sky \ud83d\ude02 Part 1 of 4 #TheOddBrains #sky #science #learnontiktok",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Why Is the Sky Blue? (And Why Isn't It Purple?)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
-  "id": "ep2_part2",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/08f2b4393fce841218689f7a1e2727dd819ab8cc/tiktok-parts/sky_part2.mp4",
-  "caption": "Part 2: the secret rainbow hiding in sunlight \ud83c\udf08 #TheOddBrains #science #rayleigh",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Why Is the Sky Blue? (And Why Isn't It Purple?)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
-  "id": "ep2_part3",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/08f2b4393fce841218689f7a1e2727dd819ab8cc/tiktok-parts/sky_part3.mp4",
-  "caption": "Part 3: so why ISN'T the sky purple? \ud83d\ude33 #TheOddBrains #science #spacefacts",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Why Is the Sky Blue? (And Why Isn't It Purple?)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
-  "id": "ep2_part4",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/08f2b4393fce841218689f7a1e2727dd819ab8cc/tiktok-parts/sky_part4.mp4",
-  "caption": "Part 4: Mars has BLUE sunsets \ud83e\ude90 Quiz time! Full episode on YouTube #TheOddBrains",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Why Is the Sky Blue? (And Why Isn't It Purple?)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
   "id": "short2",
   "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/23379abdd0f5076027af76c385db54ce5b5294bf/short-2-bolt-jokes.mp4",
   "caption": "Never say \"break a leg\" to a robot \ud83e\udd16 #TheOddBrains #funny #shorts #robot",
@@ -100,52 +60,22 @@
   "instagram_posted_at": null
  },
  {
-  "id": "ep3_part1",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/23379abdd0f5076027af76c385db54ce5b5294bf/tiktok-parts/robot_part1.mp4",
-  "caption": "Bolt has been \"thinking\" for an hour \ud83e\udd16 Part 1 of 4 #TheOddBrains #AI #robots",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Can a Robot Think? (Bolt Has Been Stuck at 99%)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
-  "id": "ep3_part2",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/23379abdd0f5076027af76c385db54ce5b5294bf/tiktok-parts/robot_part2.mp4",
-  "caption": "Part 2: can a computer really tell a cat from a muffin? \ud83d\udc31\ud83e\uddc1 #TheOddBrains #AI",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Can a Robot Think? (Bolt Has Been Stuck at 99%)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
-  "id": "ep3_part3",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/23379abdd0f5076027af76c385db54ce5b5294bf/tiktok-parts/robot_part3.mp4",
-  "caption": "Part 3: the room full of rules that changes everything \ud83d\udcd6 #TheOddBrains #AI",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Can a Robot Think? (Bolt Has Been Stuck at 99%)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
-  "id": "ep3_part4",
-  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/23379abdd0f5076027af76c385db54ce5b5294bf/tiktok-parts/robot_part4.mp4",
-  "caption": "Part 4: so... CAN a robot think? Full episode on YouTube #TheOddBrains #AI",
-  "posted": false,
-  "posted_at": null,
-  "requires_public_title": "Can a Robot Think? (Bolt Has Been Stuck at 99%)",
-  "instagram_posted": false,
-  "instagram_posted_at": null
- },
- {
   "id": "short3",
   "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/23379abdd0f5076027af76c385db54ce5b5294bf/short-3-jupiter.mp4",
   "caption": "You can't land on Jupiter. Here's why \ud83e\ude90 #TheOddBrains #space #shorts",
   "posted": false,
   "posted_at": null,
   "requires_public_title": "You Can't Land on Jupiter. Here's Why #shorts",
+  "instagram_posted": false,
+  "instagram_posted_at": null
+ },
+ {
+  "id": "short4",
+  "video_url": "https://raw.githubusercontent.com/afshaniqbal365-crypto/odd-brains-videos/24132a06f915ba119880e05590c3d5d923fe6f45/short-4-tomato-quiz.mp4",
+  "caption": "Fruit or vegetable? You have 3 seconds \ud83c\udf45 Be honest in the comments! #TheOddBrains #quiz #science #shorts",
+  "posted": false,
+  "posted_at": null,
+  "requires_public_title": "Is a Tomato a Fruit or a Vegetable? You Have 3 Seconds #shorts",
   "instagram_posted": false,
   "instagram_posted_at": null
  }
